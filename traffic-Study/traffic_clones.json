@@ -8393,14 +8393,14 @@
       "uniques": 3
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 18,
-      "uniques": 10
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 18,
+      "uniques": 10
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
